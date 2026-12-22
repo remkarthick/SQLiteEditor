@@ -25,3 +25,12 @@ chmod +x build.sh
 ```
 
 # When placing the dll file in Notepad++ make sure you place it inside a folder having a same name as the dll
+
+# If you need extra gui
+
+add files Gui.inc & patch.sh additionally(you can ignore these files if you don't need a advanced ui)
+```
+cd sqlite-npp
+./patch.sh
+./build.sh
+```
